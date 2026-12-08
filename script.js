@@ -81,3 +81,8 @@ function frame(t) {
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
+
+const ytBtn = document.getElementById("hero-btn");
+ytBtn.addEventListener("click", () => {
+  gtag('event', 'clicks_on_youtube', {});
+});
